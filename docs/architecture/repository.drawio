@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" type="device">
+  <diagram id="architecture" name="아키텍처">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageScale="1" pageWidth="839" pageHeight="289" background="#FFFFFF" shadow="0" math="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="paper" value="" style="rounded=0;strokeColor=none;fillColor=#FFFFFF;pointerEvents=0;locked=1;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="839" height="289" as="geometry" />
+        </mxCell>
+        <mxCell id="group-input" value="" style="group;" vertex="1" parent="1">
+          <mxGeometry x="8" y="93.0" width="182" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="input" value="" style="shape=mxgraph.gmdl.folder;strokeColor=#373D42;fillColor=#51575C;strokeWidth=1.65;html=0;verticalAlign=middle;" vertex="1" parent="group-input">
+          <mxGeometry x="67.0" y="0" width="48" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="input-title" value="AIHub 신고 자료" style="text;html=0;rounded=0;whiteSpace=nowrap;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;spacing=0;fontFamily=Helvetica;fontSize=17;fontStyle=0;fontColor=#24292F;" vertex="1" parent="group-input">
+          <mxGeometry x="0" y="53" width="182" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="input-note" value="승인된 신고 녹음" style="text;html=0;rounded=0;whiteSpace=nowrap;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;spacing=0;fontFamily=Helvetica;fontSize=14;fontStyle=0;fontColor=#51565C;" vertex="1" parent="group-input">
+          <mxGeometry x="0" y="77" width="182" height="19" as="geometry" />
+        </mxCell>
+        <mxCell id="group-tool" value="" style="group;" vertex="1" parent="1">
+          <mxGeometry x="286" y="93.0" width="182" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="tool" value="" style="shape=image;imageAspect=1;aspect=fixed;image=data:image/svg+xml,PHN2ZyBmaWxsPSIjMzc3NkFCIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+UHl0aG9uPC90aXRsZT48cGF0aCBkPSJNMTEuODU4IDBjLS45NzguMDA1LTEuOTEzLjA4OC0yLjczNi4yMzRDNi43LjY2MiA2LjI2IDEuNTU4IDYuMjYgMy4yMXYyLjE4Mmg1LjcyNXYuNzI3SDQuMTExYy0xLjY2NCAwLTMuMTIxIDEtMy41NzcgMi45MDMtLjUyNiAyLjE4MS0uNTQ5IDMuNTQyIDAgNS44Mi40MDcgMS42OTQgMS4zNzkgMi45MDIgMy4wNDMgMi45MDJoMS45Njl2LTIuNjE2YzAtMS44OSAxLjYzNS0zLjU1NyAzLjU3Ni0zLjU1N2g1LjcyYzEuNTkxIDAgMi44NjItMS4zMSAyLjg2Mi0yLjkxdi01LjQ1YzAtMS41NTMtMS4zMDktMi43MTgtMi44NjMtMi45NzdBMTggMTggMCAwIDAgMTEuODU4IDBNOC43NjIgMS43NTVjLjU5MSAwIDEuMDc0LjQ5MSAxLjA3NCAxLjA5NSAwIC42MDEtLjQ4MyAxLjA4Ny0xLjA3NCAxLjA4N0ExLjA4IDEuMDggMCAwIDEgNy42ODggMi44NWMwLS42MDQuNDgtMS4wOTUgMS4wNzQtMS4wOTVtOS42NTYgNC4zNjR2Mi41NDNjMCAxLjk3MS0xLjY3MSAzLjYzLTMuNTc3IDMuNjNIOS4xMjJjLTEuNTY2IDAtMi44NjIgMS4zNC0yLjg2MiAyLjkxdjUuNDUyYzAgMS41NTEgMS4zNDkgMi40NjQgMi44NjIgMi45MSAxLjgxMy41MzIgMy41NS42MjggNS43MiAwIDEuNDQtLjQxOCAyLjg2Mi0xLjI1OCAyLjg2Mi0yLjkxVjE4LjQ3aC01LjcxOXYtLjcyN2g4LjU4MmMxLjY2NCAwIDIuMjg0LTEuMTYgMi44NjItMi45MDMuNTk4LTEuNzkzLjU3My0zLjUxOCAwLTUuODE5LS40MS0xLjY1Ni0xLjE5Ni0yLjkwMy0yLjg2Mi0yLjkwM3ptLTMuMjE2IDEzLjgwN2ExLjA4IDEuMDggMCAwIDEgMS4wNzQgMS4wODhjMCAuNjA0LS40OCAxLjA5NC0xLjA3NCAxLjA5NC0uNTkyIDAtMS4wNzUtLjQ5LTEuMDc1LTEuMDk0IDAtLjYwMS40ODMtMS4wODggMS4wNzUtMS4wODgiLz48L3N2Zz4=;html=0;verticalAlign=middle;" vertex="1" parent="group-tool">
+          <mxGeometry x="67.0" y="0" width="48" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="tool-title" value="Python 파이프라인" style="text;html=0;rounded=0;whiteSpace=nowrap;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;spacing=0;fontFamily=Helvetica;fontSize=17;fontStyle=0;fontColor=#24292F;" vertex="1" parent="group-tool">
+          <mxGeometry x="0" y="53" width="182" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="tool-note" value="신고별 파일 해시 검사" style="text;html=0;rounded=0;whiteSpace=nowrap;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;spacing=0;fontFamily=Helvetica;fontSize=14;fontStyle=0;fontColor=#51565C;" vertex="1" parent="group-tool">
+          <mxGeometry x="0" y="77" width="182" height="19" as="geometry" />
+        </mxCell>
+        <mxCell id="group-train" value="" style="group;" vertex="1" parent="1">
+          <mxGeometry x="640" y="28.0" width="182" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="train" value="" style="shape=mxgraph.ios7.icons.documents;strokeColor=#343A40;fillColor=#FFFFFF;strokeWidth=1.8;html=0;verticalAlign=middle;" vertex="1" parent="group-train">
+          <mxGeometry x="67.0" y="0" width="48" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="train-title" value="학습용 527건" style="text;html=0;rounded=0;whiteSpace=nowrap;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;spacing=0;fontFamily=Helvetica;fontSize=17;fontStyle=0;fontColor=#24292F;" vertex="1" parent="group-train">
+          <mxGeometry x="0" y="53" width="182" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="train-note" value="개발용 132건" style="text;html=0;rounded=0;whiteSpace=nowrap;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;spacing=0;fontFamily=Helvetica;fontSize=14;fontStyle=0;fontColor=#51565C;" vertex="1" parent="group-train">
+          <mxGeometry x="0" y="77" width="182" height="19" as="geometry" />
+        </mxCell>
+        <mxCell id="group-eval" value="" style="group;" vertex="1" parent="1">
+          <mxGeometry x="640" y="170.0" width="182" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="eval" value="" style="shape=image;imageAspect=1;aspect=fixed;image=data:image/svg+xml,PHN2ZyBmaWxsPSIjNDc1MDVCIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+SlNPTjwvdGl0bGU+PHBhdGggZD0iTTEyLjA0MyAyMy45NjhjLjQ3OS0uMDA0Ljk1My0uMDI5IDEuNDI2LS4wOTRhMTEuODA1IDExLjgwNSAwIDAwMy4xNDYtLjg2MyAxMi40MDQgMTIuNDA0IDAgMDAzLjc5My0yLjU0MiAxMS45NzcgMTEuOTc3IDAgMDAyLjQ0LTMuNDI3IDExLjc5NCAxMS43OTQgMCAwMDEuMDItMy40NzZjLjE0OS0xLjE2LjEzNS0yLjM0Ni0uMDQ1LTMuNDk5YTExLjk2IDExLjk2IDAgMDAtLjc5My0yLjc4OCAxMS4xOTcgMTEuMTk3IDAgMDAtLjg1NC0xLjYxN2MtMS4xNjgtMS44MzctMi44NjEtMy4zMTQtNC44MS00LjNhMTIuODM1IDEyLjgzNSAwIDAwLTIuMTcyLS44N2gtLjAwNWMuMTE5LjA2My4yNC4xMzIuMzQ1LjIwMS4xMi4wNzQuMjM5LjE0Ni4zNTEuMjI1YTguOTMgOC45MyAwIDAxMS41NTkgMS4zM2MxLjA2MyAxLjE0NSAxLjc5NyAyLjU0OCAyLjIxOCA0LjA0MS4yODQuOTgyLjQzNCAxLjk5OC40OTUgMy4wMTcuMDQ0Ljc0My4wNDQgMS40OTEtLjA0NyAyLjIyOS0uMTQ5IDEuMjctLjU1NCAyLjUxLTEuMjI4IDMuNTk2YTcuNDc1IDcuNDc1IDAgMDEtMS45MDMgMi4wODRjLTEuMjQ0LjkyOC0yLjg3NyAxLjQ4Mi00LjQzNiAxLjExNGEzLjkxNiAzLjkxNiAwIDAxLS43NDgtLjI1OCA0LjY5MiA0LjY5MiAwIDAxLS43NzktLjQ1IDYuMDggNi4wOCAwIDAxLTEuMjQ0LTEuMTA1IDYuNTA3IDYuNTA3IDAgMDEtMS4wNDktMS43NDcgNy4zNjYgNy4zNjYgMCAwMS0uNDk0LTIuNTRjLS4wMy0xLjI3My4yMjUtMi41NTMuODU0LTMuNjdhNi40MyA2LjQzIDAgMDExLjY2My0xLjkxOGMuMjI1LS4xNzguNDY0LS4zMzMuNzA0LS40NzlsLjAxNi0uMDA3YTUuMTIxIDUuMTIxIDAgMDAtMS40NDEtLjEyIDQuOTYzIDQuOTYzIDAgMDAtMS4yMjguMjRjLS4zNTkuMTItLjcwNC4yNy0xLjAxOS40NWE2LjE0NiA2LjE0NiAwIDAwLS43MzMuNDk0Yy0uMjExLjE4LS40Mi4zNi0uNjE1LjU1NS0xLjEyMyAxLjE1My0xLjc2OCAyLjY4Mi0yLjAyMiA0LjI1Ni0uMTUuOTczLS4xNSAxLjk2LS4wOTEgMi45NS4xMDUgMS4zOTUuMzkxIDIuNzg3Ljk0NSA0LjA2MmE4LjUxOCA4LjUxOCAwIDAwMS4zNDggMi4xNzMgOC4xNCA4LjE0IDAgMDAzLjEzMiAyLjIzIDcuOTM0IDcuOTM0IDAgMDAyLjExMy41NGMuMDc0LjAxNS4xNDkuMDE1LjIwOS4wMTV6bS0yLjkzNC0uMzk4YTQuMTAyIDQuMTAyIDAgMDEtLjQ1LS4yMjggOC41IDguNSAwIDAxLTIuMDM4LTEuNTM0Yy0xLjA5NC0xLjEzNy0xLjgyNy0yLjU2Ni0yLjI0Ny00LjA4YTE1LjE4NCAxNS4xODQgMCAwMS0uNDk1LTMuMTcyIDEyLjE0IDEyLjE0IDAgMDEuMDQ2LTIuMDgyYy4xMzUtMS4yNTcuNDk1LTIuNTAxIDEuMTI0LTMuNThhNi44ODkgNi44ODkgMCAwMTEuNzgzLTIuMDUzIDYuMjMgNi4yMyAwIDAxMS42MzMtLjkgNS4zNjMgNS4zNjMgMCAwMTMuNTIyLS4wNDVjLjAyOSAwIC4wMjkgMCAuMDQ1LjAzLjAxNS4wMTUuMDQ1LjAxNS4wNi4wMy4wNDUuMDE2LjEwNC4wNDUuMTY1LjA3NC4yMzkuMTIuNDc5LjI3MS43MDQuNDJhNi4yOTQgNi4yOTQgMCAwMTIuMDk3IDIuNTAyYy40Mi45MTQuNjE1IDEuOTM0LjYzMSAyLjkzOC4wMTQgMS4wNzktLjE4IDIuMTU3LS42NDUgMy4xNDZhNi40MiA2LjQyIDAgMDEtMi42MzggMi44MzJjLjA5LjAzLjE4LjA0NS4yNzEuMDc1LjIyNS4wNDQuNDQ5LjA3NC42ODguMDc0IDEuNDY4LjA0NSAyLjg5Mi0uNjYgMy45NC0xLjY0Ny4xOTUtLjE4LjM3NS0uMzc1LjU0LS41ODUuMjI1LS4yNy40MzUtLjU0LjYxNC0uODIzLjIzOS0uMzc1LjQzNS0uNzUuNjE0LTEuMTU0YTguMTEyIDguMTEyIDAgMDAuNTA5LTEuNjY0Yy4xOTYtMS4wMDQuMjExLTIuMDIyLjE0OS0zLjAyNi0uMTM1LTIuMDIyLS42NzMtNC4wNDUtMS44NDItNS43MjRhOS4wNTQgOS4wNTQgMCAwMC0uNTU1LS43MTkgOS44NjggOS44NjggMCAwMC0xLjA2My0xLjAzNCA4LjQ3NyA4LjQ3NyAwIDAwLTEuMzYzLS45MTUgOS45MjcgOS45MjcgMCAwMC0xLjY5Mi0uNTk4bC0uMy0uMDZjLS4yMDktLjAzLS40Mi0uMDQ0LS42MzQtLjA2YTguNDUzIDguNDUzIDAgMDAtMS4wMTUuMDE2Yy0uNzA0LjA0NS0xLjQxMi4xNi0yLjExMi4zMzdDNS43OTkgMS4yMjcgMi44NjMgMy41NjYgMS4zIDYuNjdBMTEuODM0IDExLjgzNCAwIDAwLjIzOCA5LjgwMWExMS44MSAxMS44MSAwIDAwLS4xMDQgMy43NzVjLjEyIDEuMDIuMzc0IDIuMDIzLjc3OCAyLjk3Ny4yMjcuNTcuNTExIDEuMTI0LjgyNSAxLjY0OCAxLjA5NCAxLjc4MyAyLjY4MyAzLjIzNiA0LjUxIDQuMjQuNjg4LjM5IDEuNDA4LjY5IDIuMTU3Ljk0NC4yMjYuMDc0LjQ1LjE1LjY4OS4yMXoiLz48L3N2Zz4=;html=0;verticalAlign=middle;" vertex="1" parent="group-eval">
+          <mxGeometry x="67.0" y="0" width="48" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="eval-title" value="고정 평가 목록" style="text;html=0;rounded=0;whiteSpace=nowrap;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;spacing=0;fontFamily=Helvetica;fontSize=17;fontStyle=0;fontColor=#24292F;" vertex="1" parent="group-eval">
+          <mxGeometry x="0" y="53" width="182" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="eval-note" value="광주 화재 신고 77건" style="text;html=0;rounded=0;whiteSpace=nowrap;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;spacing=0;fontFamily=Helvetica;fontSize=14;fontStyle=0;fontColor=#51565C;" vertex="1" parent="group-eval">
+          <mxGeometry x="0" y="77" width="182" height="19" as="geometry" />
+        </mxCell>
+        <mxCell id="read" style="edgeStyle=none;rounded=0;strokeWidth=1.4;strokeColor=#626970;endArrow=block;endFill=1;endSize=7;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" edge="1" source="input" target="tool" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="caption-1" value="녹음에 라벨 연결" style="text;html=0;rounded=0;whiteSpace=nowrap;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;spacing=0;fontFamily=Helvetica;fontSize=14;fontStyle=0;fontColor=#51565C;" vertex="1" parent="1">
+          <mxGeometry x="153.0" y="90" width="170" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="split" style="edgeStyle=none;rounded=0;strokeWidth=1.4;strokeColor=#626970;endArrow=block;endFill=1;endSize=7;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" edge="1" source="tool" target="train" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="525" y="117" />
+              <mxPoint x="525" y="52" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="caption-2" value="신고 단위 분할" style="text;html=0;rounded=0;whiteSpace=nowrap;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;spacing=0;fontFamily=Helvetica;fontSize=14;fontStyle=0;fontColor=#51565C;" vertex="1" parent="1">
+          <mxGeometry x="539.0" y="24" width="170" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="manifest" style="edgeStyle=none;rounded=0;strokeWidth=1.4;strokeColor=#626970;endArrow=block;endFill=1;endSize=7;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" edge="1" source="tool" target="eval" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="525" y="117" />
+              <mxPoint x="525" y="194" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="caption-3" value="검증 자료 고정" style="text;html=0;rounded=0;whiteSpace=nowrap;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;spacing=0;fontFamily=Helvetica;fontSize=14;fontStyle=0;fontColor=#51565C;" vertex="1" parent="1">
+          <mxGeometry x="538.0" y="167" width="170" height="20" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
